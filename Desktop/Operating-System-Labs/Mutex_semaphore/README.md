@@ -41,6 +41,21 @@ The final balance is exactly 1000. Only one thread can be in the critical sectio
 
 ## Task B: Database Connection Pool with a Semaphore
 
+![Header Files and Semaphore Declaration (db_semaphore.c)](./images/Image-6.png)
+
+The required header files are included. The global semaphore db_pool represents the database connection pool, which allows 3 connections at a time.
+
+![db_client Thread Function](./images/Image-7.png)
+
+Each client thread calls sem_wait(&db_pool) to acquire a connection, prints that it acquired one, sleeps for 2 seconds to simulate database work, prints that it is releasing the connection, and calls sem_post(&db_pool) to return the connection to the pool.
+
+![main() Function for Semaphore and Threads](./images/Image-8.png)
+
+main() initializes db_pool with sem_init(&db_pool, 0, 3), creates 5 client threads, waits for all of them with pthread_join(), and destroys the semaphore with sem_destroy().
+
+![Compilation and Output of db_semaphore.c](./images/Image-9.png)
+
+Only 3 threads can use a connection at once. The first 3 acquire immediately, and the remaining 2 wait in sem_wait() until a connection is released with sem_post(). No more than 3 concurrent database connections are ever active.
 
 ## Author
 Triple
