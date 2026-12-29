@@ -15,8 +15,8 @@ Explain structure padding.
 
 ## 1D array
 
-![array_1d.c](./images/Image-1.png)
-![1D array output](./images/Image-2.png)
+![array_1d.c](./images/Image-01.png)
+![1D array output](./images/Image-02.png)
 
 ## Task A: 1D Array
 
@@ -31,8 +31,8 @@ Address = Base address + (Index × Size of one element) Example: with base 1000,
 
 ## Array and pointer
 
-![array_pointer.c](./images/Image-3.png)
-![array and pointer output](./images/Image-4.png)
+![array_pointer.c](./images/Image-03.png)
+![array and pointer output](./images/Image-04.png)
 
 ## Task B: Arrays and Pointers
 
@@ -75,7 +75,7 @@ int main(void)
 ```
 
 
-![2D array output](./images/Image-6.png)
+![2D array output](./images/Image-06.png)
 
 ## Strings
 
