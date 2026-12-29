@@ -42,3 +42,6 @@ The final balance is exactly 1000. Only one thread can be in the critical sectio
 ## Task B: Database Connection Pool with a Semaphore
 
 
+## Author
+Triple
+
