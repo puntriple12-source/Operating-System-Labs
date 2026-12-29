@@ -58,5 +58,6 @@ main() initializes db_pool with sem_init(&db_pool, 0, 3), creates 5 client threa
 Only 3 threads can use a connection at once. The first 3 acquire immediately, and the remaining 2 wait in sem_wait() until a connection is released with sem_post(). No more than 3 concurrent database connections are ever active.
 
 ## Author
-Triple
+Triple pun magar(250652)
+
 
