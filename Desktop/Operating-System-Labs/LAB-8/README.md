@@ -48,17 +48,54 @@ One element forward, which is 4 bytes for a 4-byte int.
 3. **Where does arr point when used without brackets?**
 To the first element, &arr[0]. (With sizeof or &, arr still means the whole array.)
 
-4. **What happens when arr[0] becomes *arr?** 
+4. **What happens when `arr[0]` becomes `*arr`?** 
 Dereferencing. arr[i] means *(arr + i), so arr[0] is *(arr + 0), which is *arr.
 
 ## Task C: 2D Array
 
-![array_2d.c](.images/.Image-5.png)
+
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    int matrix[2][3] = {
+        {101, 102, 103},
+        {201, 202, 203}
+    };
+
+    int val = matrix[1][1];
+    printf("The value at matrix[1][1] is: %d\n", val);
+
+    matrix[0][2] = 999;
+    printf("The new value at matrix[0][2] is: %d\n", matrix[0][2]);
+    return 0;
+}
+```
+
+
 ![2D array output](./images/Image-6.png)
 
 ## Strings
 
-![string_basis.c](.images/.Image-7.png)
+
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    char name[5] = {'M', 'a', 'n'};  
+    char name1[] = "Man";             
+
+    printf("%c%c%c\n", name[0], name[1], name[2]);
+    printf("%s\n", name1);
+    return 0;
+}
+```
+
+
 ![string basis output](.images/.Image-8.png)
 
 A string is a char array that ends with \0. "Man" needs 4 bytes.
@@ -80,7 +117,24 @@ The source gives a list of separate character values, so a basic compiler stores
 
 ## list of strings 
 
-![string_list.c](.images/.Image-9.png)
+
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    char list[3][10] = {"Cat", "Computer", "Dog"};
+
+    printf("Word at row index 0: %s\n", list[0]);
+    printf("Word at row index 1: %s\n", list[1]);
+    printf("Word at row index 2: %s\n", list[2]);
+    printf("Letter at row 1, col 3: %c\n", list[1][3]);
+    return 0;
+}
+```
+
+
 ![string list output](.images/.Image-10.png)
 
 ## Task E: List of Strings
@@ -120,7 +174,33 @@ The compiler adds 3 padding bytes. In the lecture's struct (int and char) they c
 struct
 
 5. Add a name to Student and create 2 more instances.
-![new_data.c](.images/.Image-13.png)
+
+
+```c
+#include <stdio.h>
+
+struct Student {
+    int id;
+    char name[20];
+    char grade;
+};
+
+int main(void)
+{
+    struct Student s1 = {101, "Ram", 'A'};
+    struct Student s2 = {102, "Sita", 'B'};
+    struct Student s3 = {103, "Hari", 'C'};
+
+    printf("ID: %d, Name: %s, Grade: %c\n", s1.id, s1.name, s1.grade);
+    printf("ID: %d, Name: %s, Grade: %c\n", s2.id, s2.name, s2.grade);
+    printf("ID: %d, Name: %s, Grade: %c\n", s3.id, s3.name, s3.grade);
+
+    printf("Total struct size: %zu bytes\n", sizeof(s1));
+    return 0;
+}
+```
+
+
 ![output of new data](.images/.Image-14.png)
 
 The new size is 28 bytes: 4 + 20 + 1 = 25, plus 3 bytes of padding.
