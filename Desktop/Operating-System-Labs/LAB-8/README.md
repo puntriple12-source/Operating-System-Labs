@@ -1,7 +1,4 @@
-﻿cd C:\Users\LOQ\Desktop\labs-push
-git add Desktop/Operating-System-Labs/LAB-8/README.md
-git commit -m "Add LAB-8 README"
-git push## Lab 8: Arrays, Strings and Structures in C
+﻿## Lab 8: Arrays, Strings and Structures in C
 
 ## Overview
 
