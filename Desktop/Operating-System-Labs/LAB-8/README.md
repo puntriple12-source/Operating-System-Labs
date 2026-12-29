@@ -96,7 +96,7 @@ int main(void)
 ```
 
 
-![string basis output](.images/.Image-8.png)
+![string basis output](./images/Image-08.png)
 
 A string is a char array that ends with \0. "Man" needs 4 bytes.
 
@@ -135,7 +135,7 @@ int main(void)
 ```
 
 
-![string list output](.images/.Image-10.png)
+![string list output](./images/Image-10.png)
 
 ## Task E: List of Strings
 
@@ -155,8 +155,8 @@ It needs 14 bytes (13 letters and \0) but the row has 10. Copying it with strcpy
 
 ## structures
 
-![struct_studemt.c](.images/.Image-11.png)
-![struct student output](.images/.Image-12.png)
+![struct_studemt.c](./images/Image-11.png)
+![struct student output](./images/Image-12.png)
 
 ## Task F: Structures
 
@@ -201,7 +201,7 @@ int main(void)
 ```
 
 
-![output of new data](.images/.Image-14.png)
+![output of new data](./images/Image-14.png)
 
 The new size is 28 bytes: 4 + 20 + 1 = 25, plus 3 bytes of padding.
 
