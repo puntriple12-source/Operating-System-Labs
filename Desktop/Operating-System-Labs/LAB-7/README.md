@@ -59,6 +59,7 @@ Step	What happens	Values
 
 While add() is running (conceptual drawing):
 
+```text
 Higher addresses
 +------------------------------------------+
 | main() stack frame                       |
@@ -76,6 +77,8 @@ Higher addresses
 |   b = 10                                 |
 +------------------------------------------+
 Lower addresses (the stack grows downwards)
+```
+
 After add() returns, its frame is released and sum becomes 15.
 
 3. **What I found from research**
