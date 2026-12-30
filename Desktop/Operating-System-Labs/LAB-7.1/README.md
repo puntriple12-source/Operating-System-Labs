@@ -16,7 +16,7 @@ Compare a function call with a process.
 ## Task A: Function Call
 
 ![function_call.c](./images/Image-1.png)
-![function call output](.images/Image-2.png)
+![function call output](./images/Image-2.png)
 
 Each call saves a return address on the stack, runs print_msg(), then returns to main(). The stack is Last In, First Out. It all happens in one process.
 
