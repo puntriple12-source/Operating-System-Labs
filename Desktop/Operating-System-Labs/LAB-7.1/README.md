@@ -15,15 +15,15 @@ Compare a function call with a process.
 
 ## Task A: Function Call
 
-![function_call.c](./images/Image-1.png)
-![function call output](./images/Image-2.png)
+![function_call.c](./images/Image-01.png)
+![function call output](./images/Image-02.png)
 
 Each call saves a return address on the stack, runs print_msg(), then returns to main(). The stack is Last In, First Out. It all happens in one process.
 
 ## Task B: Simple fork
 
-![fork_basic.c](./images/image-3.png)
-![fork output](./images/image-4.png)
+![fork_basic.c](./images/Image-03.png)
+![fork output](./images/Image-04.png)
 
 The first line prints once. After fork(), the parent and child both run the second line. This program has no wait(), so the order can vary and the child's line may appear after the terminal prompt.
 
@@ -31,8 +31,8 @@ The first line prints once. After fork(), the parent and child both run the seco
 
 ## Task C: Question 1
 
-![fork_wait.c](./images/image-5.png)
-![fork wait output](./images/image-6.png)
+![fork_wait.c](./images/Image-05.png)
+![fork wait output](./images/Image-06.png)
 
 A. **Explain the process that uses fork().**
 
@@ -56,8 +56,8 @@ Note: if the output is piped or redirected, "Main process" can appear twice. The
 
 ## Task D: Question 2, Two forks
 
-![fork_tree.c](./images/image-7.png)
-![fork tree output](./images/image-8.png)
+![fork_tree.c](./images/Image-07.png)
+![fork tree output](./images/Image-08.png)
 
 
 
@@ -80,8 +80,8 @@ fork_tree.c adds a printf and wait to the lecture code to show the PIDs.
 
 ## Task E: Parent and child memory
 
-![shared_var.c](./images/image-9.png)
-![shared var output](./images/image-10.png)
+![shared_var.c](./images/Image-09.png)
+![shared var output](./images/Image-10.png)
 
 1. **What does the child print?**
 
